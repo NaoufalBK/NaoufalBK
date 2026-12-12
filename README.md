@@ -1,42 +1,23 @@
+# Naoufal BENKMIL
 
-<div id="header" align="center">
-  <img src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="100"/>
-</div>
+**Data & AI Engineer** · IMT Atlantique, Data Science — 2025
 
-### Hi there 👋
+I build data pipelines and machine learning applications in Python. I’ve worked on extracting information from invoices, checking engineering data for errors and making large flight archives easy to explore.
 
-I am BENKMIL Naoufal, I am currently a second-year student at IMT Atlantique, seeking a 4 to 5-month internship starting in early April. With a passion for data science, web development, and software engineering, I am eager to apply my knowledge and skills in a professional setting. I am enthusiastic about leveraging innovative technologies to tackle real-world challenges and contribute meaningfully to impactful projects. I am eager to collaborate with forward-thinking teams and immerse myself in dynamic environments where I can continue to learn and grow.
+## FlightPulse · Aviation data explorer
 
-### 🚀 What I'm up to:
+I built FlightPulse to explore **842,772 flights** in OpenSky’s April 2020 archive. The daily count ranged from 19,729 flights on April 12 to 34,803 on April 1.
 
-- 🎓 Studying Software developpement 
-- 🌐 Learning and contributing to open-source projects
-- 📚 Seeking new challenges and opportunities to grow
+Airflow coordinates a Python pipeline that turns monthly archives into Parquet files. FastAPI serves the data to a React dashboard. To keep the map responsive, it plots a sample of 5,000 observations. The daily traffic chart uses the full archive.
 
-### 👯 I’m looking to collaborate on:
+[Explore the dashboard](https://flightpulse-mu.vercel.app/?view=archive) · [Inspect the API summary](https://flightpulse-mu.vercel.app/api/analytics/overview) · [OpenSky dataset](https://doi.org/10.5281/zenodo.5378074)
 
-- Open source projects
-- Innovative software solutions
-- Anything that involves creativity and problem-solving
+## Experience
 
-### 🤝 Let's connect!
+- **EDF R&D** · I worked with domain experts to identify errors in data from engineering diagrams. I combined rules, NLP and multimodal models to suggest corrections for review.
+- **Crédit Mutuel Arkéa** · In an academic project at IMT Atlantique, I compared OCR and vision-language models for invoice extraction and generated synthetic invoices for training and evaluation.
+- **ERMES** · I integrated the Google Ads API into an advertising platform so users could launch and manage campaigns directly from the product.
 
-- LinkedIn: https://www.linkedin.com/in/naoufal-benkmil-14b67b270
+## Contact
 
----
-
-### :hammer_and_wrench: Languages and Tools :
-
-<div>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="35px" style="padding-right:10px" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="35px" style="padding-right:10px"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="35px" style="padding-right:10px"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="35px" style="padding-right:10px"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original-wordmark.svg" width="35px" style="padding-right:10px"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="35px" style="padding-right:10px"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="35px" style="padding-right:10px"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/androidstudio/androidstudio-original.svg" width="35px" style="padding-right:10px"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" width="35px" style="padding-right:10px"/>        
-</div>
-
-
+I’m interested in applied AI and data engineering roles, international opportunities and freelance projects. [Connect on LinkedIn](https://www.linkedin.com/in/naoufal-benkmil-14b67b270)
